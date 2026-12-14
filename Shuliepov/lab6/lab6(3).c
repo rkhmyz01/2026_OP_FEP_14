@@ -1,9 +1,6 @@
 #include <stdio.h>
-#include <Windows.h>
 int main()
 {
-	SetConsoleCP(65001);
-	SetConsoleOutputCP(65001);
 	int n;
 	float x, min, max, sum = 0, avg;
 	

@@ -1,9 +1,7 @@
 #include <stdio.h>
-#include <Windows.h>
 int main(void)
 {
-	SetConsoleCP(65001);
-	SetConsoleOutputCP(65001);
+
     int number  = 3;   
     int i = 1;
     int sum = 0;
